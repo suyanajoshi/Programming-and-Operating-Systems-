@@ -7,7 +7,7 @@ int log_index = 0;
 
 void *writer(void *arg) {
     char id = *(char *)arg;
-    for (int i = 0; i < 5; i++) {
+    for (int i = 0; i < 1000; i++) {
         int pos = log_index;        /* read */
         usleep(100);                /* pause so other threads can cut in */
         log_buffer[pos] = id;       /* write */
